@@ -3,7 +3,7 @@ self.addEventListener('install', e => {
     caches.open('mesure-cache').then(cache => {
       return cache.addAll([
         '/',
-        '/mesure.html',
+        '/index.html',
         '/manifest.json'
       ]);
     })
