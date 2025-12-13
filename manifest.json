@@ -1,7 +1,7 @@
 {
   "name": "Mesure-by-YN",
   "short_name": "Mesure",
-  "start_url": "index.html",
+  "start_url": "mesure.html",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#FFA500",
